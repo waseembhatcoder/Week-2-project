@@ -1,2 +1,2 @@
 print("Hello world")
-git Init
+print("This is my second change")
